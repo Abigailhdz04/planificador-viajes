@@ -1,0 +1,16 @@
+{
+	auto_https off
+	admin off
+}
+
+:{$PORT:8080} {
+	root * /srv
+	encode gzip
+
+	# Solo los archivos con hash en el nombre pueden cachearse sin revalidar.
+	@revalidar not path_regexp \.[0-9a-f]{20}\.[a-z0-9]+$
+	header @revalidar Cache-Control "no-cache"
+
+	try_files {path} /index.html
+	file_server
+}
