@@ -1,0 +1,132 @@
+/* You can add global styles to this file, and also import other style files */
+@import '~font-awesome/css/font-awesome.min.css';
+@import './styles/defaults.css';
+@import './styles/colors.css';
+@import 'ng-pick-datetime/assets/style/picker.min.css';
+
+.large-padding,
+.lage-padding {
+    padding: 10px 15px;
+}
+
+.float-right {
+    float: right;
+}
+
+.small-font {
+    font-size: 0.8rem;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #f8fafc;
+}
+
+.nav-links .float-right a {
+    margin-left: 1em;
+}
+
+.nav-title {
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #f8fafc;
+}
+
+.form-control {
+    width: 100%;
+    outline: 0;
+    border: 0;
+    display: block;
+    padding: 10px 15px;
+    margin-top: 1em;
+    font-size: 1em;
+    box-shadow: 0 1px 3px rgb(0, 0, 0, 0.12), 0 1px 2px rgb(0, 0, 0, 0.24);
+    box-sizing: border-box;
+}
+
+.btn {
+    border: 0;
+    outline: 0;
+    border-radius: 4px;
+    padding: 1em 1.5em;
+    box-shadow: 0 1px 3px rgb(0, 0, 0, 0.12), 0 1px 2px rgb(0, 0, 0, 0.24);
+    box-sizing: border-box;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.full-width {
+    width: 100%;
+}
+
+.top-space,
+.top-spage {
+    margin-top: 1em;
+}
+
+.card {
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgb(0, 0, 0, 0.12), 0 1px 2px rgb(0, 0, 0, 0.24);
+    box-sizing: border-box;
+    position: relative;
+}
+
+.card.with-badge {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    grid-template-areas: 'title title title title title title title title badge badge';
+}
+
+.card.with-badge > div:first-child,
+.card.with-badge h4 {
+    grid-area: title;
+}
+
+.card.with-badge .badge {
+    grid-area: badge;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.card.with-badge .badge span {
+    height: 3em;
+    width: 3em;
+    border-radius: 50%;
+    font-size: 0.7em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.lateral-padding {
+    padding: 0 8px;
+}
+
+.no-background {
+    background-color: transparent;
+}
+
+button.no-background {
+    font-size: 1em;
+    outline: 0;
+    border: 0;
+}
+
+.pointer {
+    cursor: pointer;
+}
+
+.text-right {
+    text-align: right;
+}
+
+.overflow-hidden {
+    overflow: hidden;
+}

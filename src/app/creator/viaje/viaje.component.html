@@ -1,0 +1,13 @@
+<div class="large-padding" *ngIf="viaje$ | async as viaje">
+    <h3><i class="fa fa-plane"></i> {{viaje.title}}</h3>
+    <p *ngIf="viaje.description">{{viaje.description}}</p>
+</div>
+
+<actividad-creator [id]="viajeId"></actividad-creator>
+
+<div [@enterState]="(actividades | async)?.length">
+    <actividad-card *ngFor="let actividad of actividades | async; trackBy: trackActividadObjects"
+        [actividad]="actividad" [viajeId]="viajeId">
+    </actividad-card>
+</div>
+

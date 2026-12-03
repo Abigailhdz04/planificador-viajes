@@ -1,0 +1,15 @@
+<div class="large-padding" [@enterState]="(viajes.viajes | async)?.length > 0 ? 'hasValues' : 'empty'">
+
+    <a routerLink="/viaje/{{viaje.id}}" *ngFor="let viaje of viajes.viajes | async">
+
+        <article class="card block large-padding top-space with-badge">
+            <div>
+                <h4><i class="fa fa-map-marker"></i> {{viaje.title}}</h4>
+                <p *ngIf="viaje.description">{{viaje.description}}</p>
+            </div>
+            <div class="badge">
+                <span>{{ (getPendingCount(viaje.id) | async) || 0 }}</span>
+            </div>
+        </article>
+    </a>
+</div>

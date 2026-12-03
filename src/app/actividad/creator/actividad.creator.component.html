@@ -1,0 +1,27 @@
+<div class="text-right">
+    <button type="button" class="large-padding pointer no-background light-text" (click)="toggleForm()">
+        {{label()}}
+        <i class="fa {{icon()}}"></i>
+    </button>
+</div>
+
+<div class="lateral-padding overflow-hidden" [@openClose]="formState">
+    <input type="text" placeholder="Actividad, reserva o artículo (ej. Vuelo AM402, Pasaporte)" [(ngModel)]="actividad.content" class="form-control" required min="3">
+    <textarea placeholder="Lugar, clave de confirmación o notas (opcional)" [(ngModel)]="actividad.description"
+        class="form-control"></textarea>
+
+    <div class="date-time-picker">
+        <input type="text" placeholder="Fecha y hora del plan / check-in (opcional)" [owlDateTime]="dt" [owlDateTimeTrigger]="dt"
+            class="form-control" [(ngModel)]="actividad.deadline">
+
+        <owl-date-time #dt></owl-date-time>
+    </div>
+
+    <div class="top-space">
+        <button type="button" class="btn blue light-text full-width" (click)="save()">
+            <i class="fa fa-save"></i>
+            Guardar
+        </button>
+    </div>
+</div>
+

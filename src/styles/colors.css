@@ -1,0 +1,22 @@
+.blue {
+    background-color: #1b6ca8;
+}
+
+.light-text {
+    color: #f8fafc;
+}
+
+body {
+    background-color: #0f2537;
+    color: #f0f4f8;
+}
+
+.card {
+    background-color: #f8fafc;
+    color: #102a43;
+}
+
+.card.with-badge .badge span {
+    background-color: #ff6b35;
+    color: #ffffff;
+}

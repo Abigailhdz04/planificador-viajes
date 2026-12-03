@@ -1,0 +1,10 @@
+<div class="large-padding">
+    <input type="text" [(ngModel)]="viaje.title" placeholder="Nombre del viaje o sección (ej. Cancún 2026, Maleta)" class="form-control">
+    <input type="text" [(ngModel)]="viaje.description" placeholder="Destino, fechas o notas generales (opcional)" class="form-control">
+    <div class="top-spage">
+        <button type="button" class="btn blue light-text full-width" (click)="save()">
+            <i class="fa fa-save"></i> Guardar viaje
+        </button>
+    </div>
+</div>
+

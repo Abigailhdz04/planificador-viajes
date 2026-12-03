@@ -1,0 +1,12 @@
+<article class="card large-padding top-space block todo-card" (click)="press = press === 'up' ? 'down' : 'up'"
+    [@statusAnimation]="actividad.status" [@pressAnimation]="press" (swipeleft)="completed()">
+    <h4><i class="fa fa-compass"></i> {{actividad.content}}</h4>
+
+    <p *ngIf="actividad.deadline">
+        <i class="fa fa-calendar"></i>
+        {{formatDeadline(actividad.deadline)}}
+    </p>
+
+    <p *ngIf="actividad.description">{{actividad.description}}</p>
+</article>
+
