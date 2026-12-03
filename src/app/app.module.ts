@@ -26,6 +26,7 @@ import { ActividadesService } from './services/actividades.services';
 import { ActividadCardComponent } from './actividad/card/actividad.card.component';
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import { OwlDateTimeModule, OwlNativeDateTimeModule } from 'ng-pick-datetime';
+import { ServiceWorkerModule } from '@angular/service-worker';
 
 @NgModule({
   declarations: [
@@ -48,7 +49,8 @@ import { OwlDateTimeModule, OwlNativeDateTimeModule } from 'ng-pick-datetime';
     AngularFireAuthModule,
     FormsModule,
     OwlDateTimeModule,
-    OwlNativeDateTimeModule
+    OwlNativeDateTimeModule,
+    ServiceWorkerModule.register('/planificador-sw.js', { enabled: environment.production })
   ],
   providers: [AuthService, AuthGuard, UserService, ViajesService, ActividadesService],
   bootstrap: [AppComponent]

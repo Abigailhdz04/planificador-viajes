@@ -1,22 +1,46 @@
+/* Paleta y fondo de la interfaz glassmorphism */
+:root {
+    --accent: #38bdf8;
+    --accent-strong: #1b6ca8;
+    --coral: #ff6b35;
+    --text: #f0f4f8;
+    --text-soft: #c3d3e2;
+    --glass: rgba(255, 255, 255, 0.10);
+    --glass-strong: rgba(255, 255, 255, 0.17);
+    --glass-border: rgba(255, 255, 255, 0.22);
+    --shadow: 0 12px 32px rgba(4, 16, 28, 0.35);
+}
+
+body {
+    background-color: #0f2537;
+    color: var(--text);
+}
+
+/* Capa fija propia: evita los fallos de background-attachment en móviles */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: -1;
+    background:
+        radial-gradient(circle at 12% 12%, rgba(56, 189, 248, 0.45), transparent 42%),
+        radial-gradient(circle at 88% 22%, rgba(255, 107, 53, 0.32), transparent 38%),
+        radial-gradient(circle at 60% 95%, rgba(45, 212, 191, 0.30), transparent 45%),
+        linear-gradient(160deg, #0f2537 0%, #14405f 55%, #0f2537 100%);
+}
+
 .blue {
-    background-color: #1b6ca8;
+    background-color: var(--accent-strong);
 }
 
 .light-text {
     color: #f8fafc;
 }
 
-body {
-    background-color: #0f2537;
-    color: #f0f4f8;
-}
-
-.card {
-    background-color: #f8fafc;
-    color: #102a43;
-}
-
 .card.with-badge .badge span {
-    background-color: #ff6b35;
+    background-color: #b93a0b;
     color: #ffffff;
 }

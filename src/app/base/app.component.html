@@ -1,15 +1,15 @@
-<nav class="nav-links blue large-padding light-text">
+<nav class="nav-links light-text">
        <a routerLink="/">
               <span class="nav-title"><i class="fa fa-plane"></i> Planificador de Viajes</span>
        </a>
 
-       <div class="float-right" *ngIf="afAuth.authState | async">
-              <a routerLink="/new">
+       <div class="nav-actions" *ngIf="afAuth.authState | async">
+              <a routerLink="/new" class="nav-action">
                      <i class="fa fa-suitcase small-font"></i>
                      <span class="small-font">Nuevo viaje</span>
               </a>
 
-              <a href="javascript:void(0)" (click)="logout()" title="Cerrar sesión">
+              <a href="javascript:void(0)" class="nav-action" (click)="logout()" title="Cerrar sesión" aria-label="Cerrar sesión">
                      <i class="fa fa-sign-out"></i>
               </a>
        </div>
